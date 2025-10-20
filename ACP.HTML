@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Counter App</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px;
+      }
+
+      h1 {
+        font-size: 2.5em;
+      }
+
+      #display {
+        font-size: 3em;
+        margin: 20px 0;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 1em;
+        margin: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Counter App</h1>
+    <h2 id="display">0</h2>
+
+    <button id="button-increment">Increase</button>
+    <button id="button-decrement">Decrease</button>
+    <button id="button-reset">Reset</button>
+
+    <script>
+      // Step 6a: Create the value variable
+      var value = 0;
+
+      // Step 6b: Get button and display elements
+      var button_increment = document.getElementById("button-increment");
+      var button_decrement = document.getElementById("button-decrement");
+      var button_reset = document.getElementById("button-reset");
+      var display = document.getElementById("display");
+
+      // Step 6c: Add click event functions
+      button_increment.onclick = function () {
+        value++;
+        display.innerText = value;
+      };
+
+      button_decrement.onclick = function () {
+        value--;
+        display.innerText = value;
+      };
+
+      button_reset.onclick = function () {
+        value = 0;
+        display.innerText = value;
+      };
+    </script>
+  </body>
+</html>
